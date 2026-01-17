@@ -1,0 +1,68 @@
+Discount Calculation Program in Python
+📌 Assignment Overview
+
+This assignment demonstrates how to use functions, conditional statements, and basic arithmetic operations in Python to calculate the final price of an item after applying a discount. The program applies the discount only when the discount percentage is 20% or higher.
+
+🎯 Objective
+
+The objectives of this assignment are to:
+
+Define and use a Python function
+
+Apply conditional logic (if–else)
+
+Perform percentage-based calculations
+
+Display results using formatted output
+
+🧠 Program Description
+
+The program defines a function named calculate_discount that:
+
+Accepts two parameters: price and discount_percent
+
+Checks whether the discount percentage is greater than or equal to 20%
+
+Calculates and applies the discount when the condition is met
+
+Returns the original price if the discount is less than 20%
+
+🧩 Logic Flow
+
+The function receives the original price and discount percentage
+
+The program checks if the discount is 20% or higher
+
+If true:
+
+The discount amount is calculated
+
+The final price is determined by subtracting the discount from the original price
+
+If false:
+
+The original price is returned without any discount
+
+The program prints the result to the console
+
+📚 Learning Outcome
+
+After completing this assignment, the learner understands:
+
+How to write reusable functions in Python
+
+How to use conditional statements effectively
+
+How to calculate discounts using percentages
+
+How to format output for user readability
+
+🛠 Requirements
+
+Python 3.x
+
+Any Python-supported IDE or editor
+
+✍️ Author
+
+Egberipou Ebeli
